@@ -1,0 +1,11 @@
+{
+  "origins": ["TYO", "OSA"],
+  "destination": "SEL",
+  "departure_month": "2027-01",
+  "return_month": "2027-01",
+  "max_price_jpy": 20000,
+  "drop_ratio": 0.7,
+  "min_history_for_ratio": 8,
+  "direct_only": false,
+  "results_per_origin": 30
+}
